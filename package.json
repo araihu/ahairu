@@ -3,8 +3,8 @@
   "type": "module",
   "devDependencies": {
     "playwright": "1.65.1",
-    "puppeteer": "^25.18.1",
-    "wrangler": "^4.165.0"
+    "puppeteer": "^25.19.0",
+    "wrangler": "^4.168.0"
   },
   "scripts": {
     "build": "templ generate && go run ./cmd/ahairu build --asset-bundle \"$ASSET_BUNDLE\"",
