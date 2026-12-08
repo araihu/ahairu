@@ -3,7 +3,7 @@
   "type": "module",
   "devDependencies": {
     "playwright": "1.65.2",
-    "puppeteer": "^25.19.0",
+    "puppeteer": "^26.0.0",
     "wrangler": "^4.171.0"
   },
   "scripts": {
