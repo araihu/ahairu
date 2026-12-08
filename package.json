@@ -2,9 +2,9 @@
   "private": true,
   "type": "module",
   "devDependencies": {
-    "playwright": "1.65.1",
+    "playwright": "1.65.2",
     "puppeteer": "^25.19.0",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.171.0"
   },
   "scripts": {
     "build": "templ generate && go run ./cmd/ahairu build --asset-bundle \"$ASSET_BUNDLE\"",
