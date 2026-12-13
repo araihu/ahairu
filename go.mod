@@ -7,7 +7,7 @@ require (
 	github.com/araihu/goshtoso v0.6.4
 	github.com/araihu/goshtoso-app-shells v0.1.9
 	github.com/araihu/goshtoso-charts v0.0.5
-	golang.org/x/net v0.63.0
+	golang.org/x/net v0.65.0
 )
 
 require (
